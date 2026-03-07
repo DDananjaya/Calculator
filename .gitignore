@@ -1,0 +1,21 @@
+﻿## Visual Studio / MSBuild
+.vs/
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+packages/
+*.nupkg
+.nuget/
+
+## Build logs
+*.log
+
+## OS
+Thumbs.db
+.DS_Store
